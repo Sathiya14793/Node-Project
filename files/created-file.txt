@@ -1,0 +1,2 @@
+This is an created file from write file function from code
+ This is an appended text from append file function
